@@ -1,4 +1,4 @@
-Despite the name, `EoM()` is a class intended to store the attitude and positional values of the a body. This is a support class.
+Despite the name, `EoM()` is a class intended to store the attitude and positional values of the body. This is a support class.
 The EoM stores the following data as attributes:
 1. `Object_date`: date of creation of the object. At the moment this information is not used.
 2. `ID`: ID of the EoM, used to differentiate multiple instances of the same class.
@@ -10,6 +10,7 @@ The EoM stores the following data as attributes:
 8. `HISTORY`: History of the state of the EoM. It is stored as a pandas frame.
 
 ## Methods
-### `updateHISTORY()`
-This method takes as input the current instantaneous state and updates the `HISTORY`. 
-*TODOs*: It needs to be removed. No discrepancy between the current state and HISTORY shall ever be present from external callable methods.
+### `__updateHISTORY()` - Private
+This is a private method which takes as input the current instantaneous state and updates the `HISTORY` of the class. 
+This method happens a new `HISTORY` to the `self.HISTORY` attribute. If the attribute `self.HISTORY` is not present it is initialized.
+### Update 
