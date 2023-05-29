@@ -10,7 +10,20 @@ The EoM stores the following data as attributes:
 8. `HISTORY`: History of the state of the EoM. It is stored as a pandas frame.
 
 ## Methods
+### `__init__()` - Constructor
+The contractor initialises the state, history and ID of the class.
 ### `__updateHISTORY()` - Private
-This is a private method which takes as input the current instantaneous state and updates the `HISTORY` of the class. 
-This method happens a new `HISTORY` to the `self.HISTORY` attribute. If the attribute `self.HISTORY` is not present it is initialized.
-### Update 
+This private method takes the current instantaneous state as input and updates the `self.HISTORY` of the attribute. If the attribute `self.HISTORY` is not present it is initialized.
+### `updateEoM()` - Public
+This method takes as input array of the state, stores the last elements as instantaneous state and appends the history.
+### `appendHISTORY()` - Public
+This method takes as input a compatible history, stores the last element as the instantaneous state and appends the history.
+*TODOs*: It should be checked the History consistency every time something is appended(e.g. time consistency etc.)
+### `printHISTORY()` - Public
+This method prints the history.
+*TODOs*: It can be extended and adapted to the printing options of pandas.
+### `getHISTORY() - Public`
+Interface method to get the `self.HISTORY` attribute.
+*TODOs*: to be debated if `HISTORY` should be a private attribute.
+### `saveHISTORY()` - Public
+
