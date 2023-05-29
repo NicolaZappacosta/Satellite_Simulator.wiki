@@ -29,3 +29,8 @@ Interface method to get the `self.HISTORY` attribute.
 This method saves the history in a given folder.
 - Inputs:
    - *path*: path of the folder in which the history needs to be saved.
+The file is saved with the class ID as .csv file. \
+*TODOs*:
+- EXTERNALIZE THE INPUT FOR THE SAVING DIRECTORY.
+- DATAHANDLING TO BE IMPROVED. THE DATA FROM THE OBJECT CAN BE DISCHARGED AND APPENDED.
+- LOADING HISTORY
