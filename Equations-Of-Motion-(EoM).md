@@ -34,3 +34,6 @@ The file is saved with the class ID as .csv file. \
 - EXTERNALIZE THE INPUT FOR THE SAVING DIRECTORY.
 - DATAHANDLING TO BE IMPROVED. THE DATA FROM THE OBJECT CAN BE DISCHARGED AND APPENDED.
 - LOADING HISTORY
+
+### `eom2HISTORY()` - Static
+Static method to refactor the EoM data into `HISTORY` format.
