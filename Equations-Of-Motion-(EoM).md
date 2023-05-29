@@ -22,8 +22,10 @@ This method takes as input a compatible history, stores the last element as the 
 ### `printHISTORY()` - Public
 This method prints the history.
 *TODOs*: It can be extended and adapted to the printing options of pandas.
-### `getHISTORY() - Public`
+### `getHISTORY()` - Public
 Interface method to get the `self.HISTORY` attribute.
 *TODOs*: to be debated if `HISTORY` should be a private attribute.
 ### `saveHISTORY()` - Public
-
+This method saves the history in a given folder.
+- Inputs:
+   - *path*: path of the folder in which the history needs to be saved.
